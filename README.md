@@ -3,6 +3,9 @@ APSIS One integration for PrestaShop
  
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL%202.0-brightgreen.svg)](LICENSE)
 
+> ⚠️ **This integration is no longer supported or maintained by Apsis.**
+> It is provided as-is, as open source, without warranty or support — including for existing users. Apsis will not answer support requests, fix bugs or release new versions. The repository is archived and read-only; you're welcome to fork it and adapt it under its licence.
+
 ## Requirements
 
 - PHP 7.1+
@@ -26,16 +29,9 @@ Go in the back office of your shop and follow these steps:
 - Locate the module again. If necessary, click >> Configure.
 - Once configuration is complete, be sure to test the module immediately to confirm that it functions as planned.
 
-## Support
+## Documentation
 
 Full support documentation and setup guides available [here](https://knowledge.apsis.com/hc/en-us/articles/360012942780-Magento).
-
-## Contribution
-
-You are welcome to contribute to our APSIS One integration for PrestaShop. You can either:
-- Report a bug: Create a [GitHub issue](https://github.com/ApsisInternational/apsis_one/issues/new) including detailed description, steps to reproduce issue, PrestaShop version including the module version number.
-- Fix a bug: Please clone our [Develop branch](https://github.com/ApsisInternational/apsis_one/tree/develop) to include your changes and submit your Pull Request.
-- To request a feature: Please contact us through [support](https://www.apsis.com/services/support)
 
 ## Internal Docs
 
